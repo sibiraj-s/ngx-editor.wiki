@@ -47,7 +47,9 @@ Default: `yes` <br>
 Accepted values: `yes|no`
 
 
+### HTML binding
 
+`[(html)]` provides two-way binding for the editor's content
 
 
 [translate]:https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/translate
