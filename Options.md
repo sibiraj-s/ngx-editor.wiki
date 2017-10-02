@@ -49,7 +49,7 @@ Accepted values: `yes|no`
 
 ### HTML binding
 
-`[(html)]` provides two-way binding for the editor's content
+`[(html)]="htmlContent"` provides two-way binding with the editor, where `htmlContent` is the scope variable that will hold editor's HTML content.
 
 
 [translate]:https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/translate
