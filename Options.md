@@ -6,7 +6,7 @@
 
 ***
 
-### Attributes
+### Properties
 The options provided directly will be considered as the primary option.
 
 #### Placeholder
@@ -47,7 +47,6 @@ translate: string
 ```
 Default: `yes` <br>
 Accepted values: `yes|no`
-
 
 ***
 
