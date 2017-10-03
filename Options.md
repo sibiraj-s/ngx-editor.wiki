@@ -1,4 +1,4 @@
-### Usage
+## Usage
 
 ```html
 <app-ngx-editor [placeholder]="'Enter text here...'" [spellcheck]="true" [(html)]="htmlContent"></app-ngx-editor>
@@ -6,7 +6,7 @@
 
 ***
 
-### Properties
+## Properties
 The options provided directly will be considered as the primary option. In order to enable two-way data binding with these properties use `Banana Brackets [()]`
 
 Example: `[(spellcheck)]="spellCheckValue"`
@@ -72,7 +72,7 @@ Accepted values: check [here][mh]
 
 ***
 
-### HTML binding
+## HTML binding
 
 `[(html)]="htmlContent"` provides two-way binding with the editor, where `htmlContent` is the scope variable that will hold editor's HTML content.
 
