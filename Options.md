@@ -50,6 +50,26 @@ translate: string
 Default: `yes` <br>
 Accepted values: `yes|no`
 
+#### height
+
+The height property sets the height of the editor.
+
+```
+height: string
+```
+Default: `auto`<br>
+Accepted values: check [here][height]
+
+#### minHeight
+
+The min-height property sets the minimum height of the editor.
+
+```
+minHeight: string
+```
+Default: `0rem`<br>
+Accepted values: check [here][min-height]
+
 ***
 
 ### HTML binding
@@ -58,3 +78,5 @@ Accepted values: `yes|no`
 
 
 [translate]:https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/translate
+[height]:https://www.w3schools.com/cssref/pr_dim_height.asp
+[mh]:https://www.w3schools.com/cssref/pr_dim_min-height.asp
