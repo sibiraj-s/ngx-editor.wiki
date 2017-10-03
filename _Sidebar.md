@@ -3,3 +3,5 @@
 * [[Options]]
 * [[Options In Short]]
 * [[Events]]
+* [[Configuration]]
+* [[Toolbar]]
