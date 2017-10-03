@@ -23,4 +23,4 @@ See [[Options In Short]] for more information
 
 #### Toolbar Options
 
-Check [[toolbar]] page for options and customization.
+Visit [[toolbar]] page for options and customization.
