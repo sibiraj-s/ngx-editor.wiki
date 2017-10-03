@@ -67,8 +67,28 @@ The min-height property sets the minimum height of the editor.
 ```
 minHeight: string
 ```
-Default: `0rem`<br>
+Default: `0r`<br>
 Accepted values: check [here][mh]
+
+#### Width
+
+The width property sets the width of the editor.
+
+```
+width: string
+```
+Default: `auto`<br>
+Accepted values: check [here][width]
+
+#### MinWidth
+
+The min-width property sets the minimum width of the editor.
+
+```
+minWidth: string
+```
+Default: `0`<br>
+Accepted values: check [here][mw]
 
 ***
 
@@ -79,4 +99,6 @@ Accepted values: check [here][mh]
 
 [translate]:https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/translate
 [height]:https://www.w3schools.com/cssref/pr_dim_height.asp
+[width]:https://www.w3schools.com/cssref/pr_dim_width.asp
+[mw]:https://www.w3schools.com/cssref/pr_dim_min-width.asp
 [mh]:https://www.w3schools.com/cssref/pr_dim_min-height.asp
