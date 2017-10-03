@@ -9,7 +9,7 @@ The options provided directly will be considered as the primary option.
 | height        | string     | auto               | [height][height]| The height property sets the height of the editor.|
 | minHeight     | string     | 0rem               | [min-height][mh]| The minHeight property is used to set the minimum height of the editor.
 
-
+Visit [[options]] page for detailed explaination
 
 [height]:https://www.w3schools.com/cssref/pr_dim_height.asp
 [mh]:https://www.w3schools.com/cssref/pr_dim_min-height.asp
