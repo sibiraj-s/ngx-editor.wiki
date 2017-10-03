@@ -12,9 +12,9 @@
 Install via Package managers such as [npm][npm] or [yarn][yarn]
 
 ```bash
-npm install ngx-editor@1.0.0-beta.1 --save
+npm install ngx-editor --save
 # or
-yarn add ngx-editor@1.0.0-beta.1
+yarn add ngx-editor
 ```
 
 ### Usage
