@@ -50,7 +50,7 @@ translate: string
 Default: `yes` <br>
 Accepted values: `yes|no`
 
-#### height
+#### Height
 
 The height property sets the height of the editor.
 
@@ -60,7 +60,7 @@ height: string
 Default: `auto`<br>
 Accepted values: check [here][height]
 
-#### minHeight
+#### MinHeight
 
 The min-height property sets the minimum height of the editor.
 
