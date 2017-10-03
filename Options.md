@@ -7,7 +7,9 @@
 ***
 
 ### Properties
-The options provided directly will be considered as the primary option.
+The options provided directly will be considered as the primary option. In order to enable two-way data binding with these properties use `Banana Brackets [()]`
+
+Example: `[(spellcheck)]="spellCheckValue"`
 
 #### Placeholder
 
