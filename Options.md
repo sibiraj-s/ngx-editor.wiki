@@ -4,6 +4,8 @@
 <app-ngx-editor [placeholder]="'Enter text here...'" [spellcheck]="true" [(html)]="htmlContent"></app-ngx-editor>
 ```
 
+***
+
 ### Attributes
 The options provided directly will be considered as the primary option.
 
@@ -46,6 +48,8 @@ translate: string
 Default: `yes` <br>
 Accepted values: `yes|no`
 
+
+***
 
 ### HTML binding
 
