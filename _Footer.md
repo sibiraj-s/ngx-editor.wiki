@@ -1,1 +1,1 @@
-[[Options]] for editor
+Editor demo [here](https://sibiraj-s.github.io/ngx-editor/)
