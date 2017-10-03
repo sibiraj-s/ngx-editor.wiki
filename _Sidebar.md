@@ -1,5 +1,5 @@
 **In-Depth Guide**
-* [[Home|ngxEditor]]
+* [[ngxEditor]]
 * [[Options]]
 * [[Options In Short]]
 * [[Events]]
