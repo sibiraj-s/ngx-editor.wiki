@@ -68,7 +68,7 @@ The min-height property sets the minimum height of the editor.
 minHeight: string
 ```
 Default: `0rem`<br>
-Accepted values: check [here][min-height]
+Accepted values: check [here][mh]
 
 ***
 
