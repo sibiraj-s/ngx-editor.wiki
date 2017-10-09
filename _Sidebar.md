@@ -5,3 +5,4 @@
 * [[Events]]
 * [[Configuration]]
 * [[Toolbar]]
+* [[Resizer]]
