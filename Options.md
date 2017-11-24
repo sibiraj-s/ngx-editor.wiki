@@ -1,7 +1,7 @@
 ## Usage
 
 ```html
-<app-ngx-editor [placeholder]="'Enter text here...'" [spellcheck]="true" [(html)]="htmlContent"></app-ngx-editor>
+<app-ngx-editor [placeholder]="'Enter text here...'" [spellcheck]="true" [(ngModel)]="htmlContent"></app-ngx-editor>
 ```
 
 ***
@@ -94,7 +94,7 @@ Accepted values: check [here][mw]
 
 ## HTML binding
 
-`[(html)]="htmlContent"` provides two-way binding with the editor, where `htmlContent` is the scope variable that will hold editor's HTML content.
+`[(ngModel)]="htmlContent"` provides two-way binding with the editor, where `htmlContent` is the scope variable that will hold editor's HTML content.
 
 
 [translate]:https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/translate
