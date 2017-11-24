@@ -2,7 +2,7 @@ The Configuration can be provided using `config` property
 
 ### Usage
 ```
-<app-ngx-editor [config]="editorConfig" [(html)]="htmlContent"></app-ngx-editor>
+<app-ngx-editor [config]="editorConfig" [(ngModel)]="htmlContent"></app-ngx-editor>
 ```
 
 The config property is a JSON object
