@@ -50,6 +50,14 @@ translate: string
 Default: `yes` <br>
 Accepted values: `yes|no`
 
+#### Show/Hide Toolbar
+Show or hide toolbar
+
+```
+showToolbar: boolean
+```
+Default: `true`
+
 #### Height
 
 The height property sets the height of the editor.
