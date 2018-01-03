@@ -10,6 +10,7 @@ The options provided directly will be considered as the primary option.
 | minHeight     | string     | 0rem               | [here][mh]| The minHeight property is used to set the minimum height of the editor.|
 | width         | string     | auto               | [here][width]| The width property sets the width of the editor.|
 | minWidth      | string     | 0rem               | [here][mw]| The minWidth property is used to set the minimum width of the editor.|
+| showToolbar   | boolran    | true               | boolean    | show / hide toolbar|
 | toolbar       | array of arrays | [here][toolbar] | [here][toolbar] | The toolbar property sets toolbar for the editor. |
 
 Visit [[options]] page for detailed explaination
